@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up Form</title>
+    <style>
+        form {
+            background-color: #f2f2f2;
+            padding: 300px;
+            border-radius: 50px;
+            box-shadow: 0 0 100px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 40%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+        a button {
+            background-color: #008CBA;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        label Welcome to Sign up Form{
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            align-text: center;
+        }
+    </style>
+</head>
+
+
+<div class="left">
+<form action="/submit" method="POST">
+<lable>Welcome to Sign up Form</lable><br><br>
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required><br><br>
+    
+    
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required><br><br>
+    <br>
+    <input type="submit" value="Submit">
+    <a href="get_data"><button>View Data</button></a>
+</form>
+<a href="get_data"><button>View Data</button></a>
+</div>
+<!--<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: whitesmoke;
+        color: black;
+        margin: 20px;
+        padding: 20px;
+    }
+    p {
+        text-align: center;
+        color: black;
+        font-size: 30px;
+        font-family: 'Arial', sans-serif;
+        border: 0caps;
+    }
+    .centered {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 80vh;
+    }-->
+</style>
+</html>
